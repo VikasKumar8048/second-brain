@@ -1,0 +1,32 @@
+# ==========================================================================
+# requirements.txt
+# --------------------------------------------------------------------------
+# Why this file exists:
+#   Pins exact dependency versions so the project behaves the same on your
+#   machine, your teammate's machine, and in CI/Docker later. This is a
+#   real-world habit — "works on my machine" bugs are usually caused by
+#   unpinned or mismatched dependencies.
+# ==========================================================================
+
+# --- Web framework ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# --- Data validation / settings ---
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# --- Database ---
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg2-binary==2.9.10
+
+# --- Auth / security ---
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+python-multipart==0.0.20   # required for OAuth2PasswordRequestForm / file uploads
+
+# --- Utilities ---
+python-dotenv==1.0.1
+email-validator==2.2.0
